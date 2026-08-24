@@ -1,142 +1,139 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>RIKWOR — Логи наказаний</title>
+<title>RIKWOR — Логи наказаний</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #0d0d0d;
-            color: white;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
 
-        header {
-            text-align: center;
-            padding: 45px 15px;
-            background: linear-gradient(135deg, #1b5e20, #080808);
-        }
+header {
+    text-align: center;
+    padding: 45px 15px;
+    background: linear-gradient(135deg, #1b5e20, #080808);
+}
 
-        header h1 {
-            font-size: 35px;
-            margin-bottom: 10px;
-        }
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
 
-        header p {
-            color: #aaa;
-        }
+header p {
+    color: #aaa;
+}
 
-        .ip {
-            margin-top: 15px;
-            color: #66bb6a !important;
-            font-size: 18px;
-        }
+.ip {
+    margin-top: 15px;
+    color: #66bb6a !important;
+    font-size: 18px;
+}
 
-        .container {
-            max-width: 900px;
-            margin: auto;
-            padding: 25px 15px;
-        }
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 25px 15px;
+}
 
-        .log {
-            background: #1b1b1b;
-            border-radius: 12px;
-            padding: 18px;
-            margin-bottom: 15px;
-            border-left: 5px solid #43a047;
-        }
+.log {
+    background: #1b1b1b;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-left: 5px solid #43a047;
+}
 
-        .player {
-            font-size: 20px;
-            font-weight: bold;
-            color: #66bb6a;
-        }
+.player {
+    font-size: 20px;
+    font-weight: bold;
+    color: #66bb6a;
+}
 
-        .info {
-            margin-top: 8px;
-            line-height: 1.6;
-        }
+.info {
+    margin-top: 8px;
+    line-height: 1.6;
+}
 
-        .rule {
-            color: #aaa;
-        }
+.rule {
+    color: #aaa;
+}
 
-        .punishment {
-            color: #ffb74d;
-            font-weight: bold;
-        }
+.punishment {
+    color: #ffb74d;
+    font-weight: bold;
+}
 
-        .moderator {
-            color: #64b5f6;
-        }
+.moderator {
+    color: #64b5f6;
+}
 
-        .date {
-            color: #777;
-            font-size: 13px;
-            margin-top: 10px;
-        }
+.date {
+    color: #777;
+    font-size: 13px;
+    margin-top: 10px;
+}
 
-        .button {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 13px 22px;
-            background: #43a047;
-            color: white;
-            text-decoration: none;
-            border: none;
-            border-radius: 10px;
-            font-weight: bold;
-            font-size: 15px;
-            cursor: pointer;
-        }
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 22px;
+    background: #43a047;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
 
-        .button:hover {
-            background: #66bb6a;
-        }
+.button:hover {
+    background: #66bb6a;
+}
 
-        .donate {
-            text-align: center;
-            margin: 35px 0 25px;
-        }
+.donate {
+    text-align: center;
+    margin-top: 35px;
+}
 
-        .donate-button {
-            background: #8b0000;
-            cursor: not-allowed;
-        }
+.donate-button {
+    background: #8b0000;
+    cursor: not-allowed;
+}
 
-        .donate-button:hover {
-            background: #8b0000;
-        }
+.donate-button:hover {
+    background: #8b0000;
+}
 
-        .development {
-            color: #ff3333;
-            margin-top: 8px;
-            font-weight: bold;
-        }
+.development {
+    color: #ff3333;
+    margin-top: 8px;
+    font-weight: bold;
+}
 
-        .back {
-            text-align: center;
-        }
-
-        footer {
-            text-align: center;
-            padding: 25px;
-            color: #666;
-        }
-    </style>
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #666;
+}
+</style>
 </head>
 
 <body>
 
 <header>
+
     <h1>📋 Логи наказаний</h1>
 
     <p>История нарушений и наказаний игроков</p>
@@ -149,296 +146,131 @@
     <button class="button" onclick="copyIP()">
         📋 Скопировать IP
     </button>
+
 </header>
 
 
 <div class="container">
 
+    <!-- 1.1 -->
     <div class="log">
         <div class="player">👤 Player123</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">1.1 — Оскорбление в матной форме</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Мут на 1 день</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Moderator</span>
+            Правило: <span class="rule">1.1 — Оскорбление в матной форме</span><br>
+            Наказание: <span class="punishment">Мут на 1 день</span><br>
+            Модератор: <span class="moderator">Moderator</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 15:30
-        </div>
+        <div class="date">25.08.2026 • 15:30</div>
     </div>
 
-
+    <!-- 1.2 -->
     <div class="log">
         <div class="player">👤 Player456</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">1.2 — Оскорбление</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Мут на 6 часов</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Admin</span>
+            Правило: <span class="rule">1.2 — Оскорбление</span><br>
+            Наказание: <span class="punishment">Мут на 6 часов</span><br>
+            Модератор: <span class="moderator">Admin</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 15:42
-        </div>
+        <div class="date">25.08.2026 • 15:42</div>
     </div>
 
-
+    <!-- 1.3 -->
     <div class="log">
         <div class="player">👤 Player789</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">1.3 — Оскорбление администрации</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 14 дней</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Admin</span>
+            Правило: <span class="rule">1.3 — Оскорбление администрации</span><br>
+            Наказание: <span class="punishment">Бан на 14 дней</span><br>
+            Модератор: <span class="moderator">Admin</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 16:01
-        </div>
+        <div class="date">25.08.2026 • 16:01</div>
     </div>
 
-
+    <!-- 2.1 -->
     <div class="log">
         <div class="player">👤 Player321</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">2.1 — Упоминание другого сервера</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 30 дней</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Moderator</span>
+            Правило: <span class="rule">2.1 — Упоминание другого сервера</span><br>
+            Наказание: <span class="punishment">Бан на 30 дней</span><br>
+            Модератор: <span class="moderator">Moderator</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 16:15
-        </div>
+        <div class="date">25.08.2026 • 16:15</div>
     </div>
 
-
+    <!-- 2.2 -->
     <div class="log">
         <div class="player">👤 Hacker</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">2.2 — Игра с читами</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 50 дней</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Admin</span>
+            Правило: <span class="rule">2.2 — Игра с читами</span><br>
+            Наказание: <span class="punishment">Бан на 50 дней</span><br>
+            Модератор: <span class="moderator">Admin</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 16:30
-        </div>
+        <div class="date">25.08.2026 • 16:30</div>
     </div>
 
-
+    <!-- 2.3 -->
     <div class="log">
         <div class="player">👤 Cheater</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">2.3 — Отказ от проверки</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 50 дней</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Moderator</span>
+            Правило: <span class="rule">2.3 — Отказ от проверки</span><br>
+            Наказание: <span class="punishment">Бан на 50 дней</span><br>
+            Модератор: <span class="moderator">Moderator</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 16:45
-        </div>
+        <div class="date">25.08.2026 • 16:45</div>
     </div>
 
-
+    <!-- 2.4 -->
     <div class="log">
         <div class="player">👤 Player777</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">2.4 — Признание на проверке</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 30 дней</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Admin</span>
+            Правило: <span class="rule">2.4 — Признание на проверке</span><br>
+            Наказание: <span class="punishment">Бан на 30 дней</span><br>
+            Модератор: <span class="moderator">Admin</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 17:00
-        </div>
+        <div class="date">25.08.2026 • 17:00</div>
     </div>
 
-
+    <!-- 2.5 -->
     <div class="log">
         <div class="player">👤 Player999</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">2.5 — Признание в чате</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 10 дней</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Moderator</span>
+            Правило: <span class="rule">2.5 — Признание в чате</span><br>
+            Наказание: <span class="punishment">Бан на 10 дней</span><br>
+            Модератор: <span class="moderator">Moderator</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 17:15
-        </div>
+        <div class="date">25.08.2026 • 17:15</div>
     </div>
 
-
+    <!-- 2.6 -->
     <div class="log">
         <div class="player">👤 ToxicPlayer</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">2.6 — Оскорбление проекта</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 60 дней</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Admin</span>
+            Правило: <span class="rule">2.6 — Оскорбление проекта</span><br>
+            Наказание: <span class="punishment">Бан на 60 дней</span><br>
+            Модератор: <span class="moderator">Admin</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 17:30
-        </div>
+        <div class="date">25.08.2026 • 17:30</div>
     </div>
 
-
+    <!-- 3.1 -->
     <div class="log">
         <div class="player">👤 Hacker123</div>
-
         <div class="info">
-            Правило:
-            <span class="rule">3.1 — Взлом аккаунта</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 50 дней по IP</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Admin</span>
+            Правило: <span class="rule">3.1 — Взлом аккаунта</span><br>
+            Наказание: <span class="punishment">Бан на 50 дней по IP</span><br>
+            Модератор: <span class="moderator">Admin</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 17:45
-        </div>
+        <div class="date">25.08.2026 • 17:45</div>
     </div>
 
-
+    <!-- 3.2 -->
     <div class="log">
-        <div class="player">👤 Hacker456</div>
-
+        <div class="player">👤 Hack</div>
         <div class="info">
-            Правило:
-            <span class="rule">3.2 — Попытка взлома аккаунта</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 50 дней</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Admin</span>
+            Правило: <span class="rule">3.2 — Попытка взлома аккаунта</span><br>
+            Наказание: <span class="punishment">Бан на 50 дней</span><br>
+            Модератор: <span class="moderator">Admin</span>
         </div>
-
-        <div class="date">
-            25.08.2026 • 18:00
-        </div>
-    </div>
-
-
-    <div class="log">
-        <div class="player">👤 FakeAdmin</div>
-
-        <div class="info">
-            Правило:
-            <span class="rule">3.3 — Выдача себя за администрацию</span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 40 дней</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Moderator</span>
-        </div>
-
-        <div class="date">
-            25.08.2026 • 18:15
-        </div>
-    </div>
-
-
-    <div class="log">
-        <div class="player">👤 Trader</div>
-
-        <div class="info">
-            Правило:
-            <span class="rule">
-                3.4 — Обмен ресурсов за реальные деньги
-            </span>
-            <br>
-
-            Наказание:
-            <span class="punishment">Бан на 50 дней по IP</span>
-            <br>
-
-            Модератор:
-            <span class="moderator">Admin</span>
-        </div>
-
-        <div class="date">
-            25.08.2026 • 18:30
-        </div>
+        <div class="date">25.08.2026 • 18:00</div>
     </div>
 
 
@@ -456,17 +288,6 @@
 
     </div>
 
-
-    <!-- НАЗАД -->
-
-    <div class="back">
-
-        <a class="button" href="index.html">
-            ← Вернуться на сайт
-        </a>
-
-    </div>
-
 </div>
 
 
@@ -478,11 +299,11 @@
 <script>
 function copyIP() {
     navigator.clipboard.writeText("rikwor.aternos.me")
-        .then(function() {
+        .then(() => {
             alert("✅ IP скопирован: rikwor.aternos.me");
         })
-        .catch(function() {
-            alert("IP сервера: rikwor.aternos.me");
+        .catch(() => {
+            alert("IP: rikwor.aternos.me");
         });
 }
 </script>
