@@ -1,0 +1,53 @@
+name: MoonBans
+version: 1.1.0
+main: me.moonworld.moonbans.MoonBansPlugin
+api-version: '1.21'
+author: MoonWorld
+
+commands:
+  ban:
+    description: Забанить игрока навсегда
+    permission: moonbans.ban
+  tempban:
+    description: Временно забанить игрока
+    permission: moonbans.tempban
+  banip:
+    description: Забанить IP навсегда
+    permission: moonbans.banip
+  tempbanip:
+    description: Временно забанить IP
+    permission: moonbans.tempbanip
+  mute:
+    description: Замутить игрока навсегда
+    permission: moonbans.mute
+  tempmute:
+    description: Временно замутить игрока
+    permission: moonbans.tempmute
+  muteip:
+    description: Замутить IP навсегда
+    permission: moonbans.muteip
+  tempmuteip:
+    description: Временно замутить IP
+    permission: moonbans.tempmuteip
+  unban:
+    description: Снять бан с игрока или IP
+    permission: moonbans.unban
+  unmute:
+    description: Снять мут с игрока или IP
+    permission: moonbans.unmute
+  moonbans:
+    description: Управление плагином MoonBans
+    permission: moonbans.admin
+
+permissions:
+  moonbans.ban: { default: op }
+  moonbans.tempban: { default: op }
+  moonbans.banip: { default: op }
+  moonbans.tempbanip: { default: op }
+  moonbans.mute: { default: op }
+  moonbans.tempmute: { default: op }
+  moonbans.muteip: { default: op }
+  moonbans.tempmuteip: { default: op }
+  moonbans.unban: { default: op }
+  moonbans.unmute: { default: op }
+  moonbans.admin: { default: op }
